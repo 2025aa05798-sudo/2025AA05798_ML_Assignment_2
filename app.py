@@ -10,7 +10,14 @@ import matplotlib.pyplot as plt
 st.set_page_config(page_title="Heart Disease Prediction App", layout="wide")
 
 st.title("Heart Disease Prediction - Machine Learning Models")
+
+st.markdown("### 📥 Download Sample Test CSV")
+st.markdown(
+    "[Click here to download test_data.csv](https://raw.githubusercontent.com/2025aa05798-sudo/2025AA05798_ML_Assignment_2/main/data/test_data.csv)"
+)
+
 st.write("Upload a test dataset, select a trained model, and view its performance metrics.")
+
 
 # Load models
 models = {
@@ -80,3 +87,4 @@ if uploaded_file is not None:
         ax.set_xlabel("Predicted")
         ax.set_ylabel("Actual")
         st.pyplot(fig)
+
